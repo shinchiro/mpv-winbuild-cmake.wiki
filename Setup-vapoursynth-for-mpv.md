@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/BXS7MSi.png)
 
-2. Get [Python 3.7.x](https://www.python.org/downloads/release/python-364). Download the embeddable file and extract it in same folder as mpv.exe. Always double check python's version requirement for [vapoursynth](http://www.vapoursynth.com/doc/installation.html#windows-installation-instructions).
+2. Get [Python 3.9.x](https://www.python.org/downloads/release/python-364). Download the embeddable file and extract it in same folder as mpv.exe. Always double check python's version requirement for [vapoursynth](http://www.vapoursynth.com/doc/installation.html#windows-installation-instructions).
 
 ![](https://i.imgur.com/2J7h5mq.png)
 ![](https://i.imgur.com/4EknI56.png)
