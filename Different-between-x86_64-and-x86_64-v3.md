@@ -20,3 +20,4 @@ cx16
 popcnt
 f16c
 ```
+Cpu which dont have these features will fail to launch the x86_64-v3 build
